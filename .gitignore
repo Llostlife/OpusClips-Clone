@@ -1,0 +1,44 @@
+# --- Secrets (never commit these) ---
+.env
+.env.*
+!.env.example
+
+# --- Python virtual environments (any name: .venv, .venv314, venv, env) ---
+.venv*/
+venv/
+env/
+
+# --- Python cache / build output ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- App data: uploads, rendered clips, database, temp files ---
+data/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.ass
+
+# --- Video files (large; never commit) ---
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
+
+# --- Archives ---
+*.rar
+*.zip
+
+# --- Editor / OS junk ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
